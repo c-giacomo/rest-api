@@ -133,7 +133,7 @@ public interface ExpenseApi {
             @Parameter(hidden = true) @AuthenticationPrincipal ApplicationUser applicationUser
     );
 
-    public static final String PATH_GET_EXPENSE_BY_ID = "/expense/{id}";
+    String PATH_GET_EXPENSE_BY_ID = "/expense/{id}";
     /**
      * GET /expense/{id} : Get Expense with respective ID
      * Get expense by his ID.
