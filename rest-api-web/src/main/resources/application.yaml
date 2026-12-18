@@ -24,6 +24,8 @@ spring:
     password:
     locations: classpath:migration
     enabled: true
+    schemas:
+    url: "jdbc:h2:file:C:/workspaceIntelliJ/h2-dbms/rest-api/restapidb;AUTO_SERVER=TRUE;"
 
   jpa:
     hibernate:
@@ -81,12 +83,6 @@ app:
 openapi:
  exampleRestArchetype:
    base-path: /api/v1
-
-# NOT NEEDED WITH THE DATASOURCE CONFIG ABOVE
-# spring:
-#   flyway:
-#     schemas:
-#     url: jdbc:h2:mem:rest
 
 # Optional lazy initialization
 # spring:
